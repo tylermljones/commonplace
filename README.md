@@ -96,3 +96,7 @@ You can skip `epub_to_md.py` and make the Markdown files any other way. `index.p
 ## What's not in this repo
 
 No books and no index. The index files hold text copied out of the books, so `.gitignore` keeps them, the `books/` folder, EPUBs and the downloaded model out of Git.
+
+## Licence
+
+MIT. See [LICENSE](LICENSE). It covers the code only, not any books you index with it.
