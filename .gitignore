@@ -1,0 +1,27 @@
+# Index files: these hold text copied out of books, so they must never be committed.
+chroma_db/
+bm25_index.pkl
+index_state.json
+*.tmp
+.library_text/
+metadata.db
+
+# Book files of any kind. Put your own books in books/ (ignored) or point RAG_BOOKS_DIR elsewhere.
+books/
+*.epub
+*.mobi
+*.azw
+*.azw3
+*.pdf
+
+# Downloaded embedding model and the Python environment
+models/
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Local settings and secrets
+.env
+.env.*
+!.env.example
